@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* simple defaults */
+html, body, #root { height: 100%; }
+body { @apply bg-white text-gray-800 antialiased; }
+.container-responsive { @apply container mx-auto px-4; }
